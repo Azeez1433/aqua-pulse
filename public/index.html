@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0d">
+  <meta name="description" content="Aqua Pulse — Reliable Borewell Submersible Motor Repair, Copper Winding, Installation & Water Pump Services.">
+  <title>Aqua Pulse — Borewell Motor Repair & Water Pump Services</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Sticky Netflix-Inspired Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="brand" aria-label="Aqua Pulse Home">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
+            <rect width="36" height="36" rx="8" fill="#e50914"/>
+            <path d="M18 7C21.8 12.5 24 15.2 24 18.6A6 6 0 1 1 12 18.6C12 15.2 14.2 12.5 18 7Z" fill="#ffffff"/>
+            <circle cx="18" cy="19.2" r="2.2" fill="#090a0d"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>AQUA <span class="accent-text">PULSE</span></strong>
+          <small>ఆక్వా పల్స్ · एक्वा पल्स</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="#home" data-i18n="navHome">Home</a>
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#motors" data-i18n="navMotors">Motors</a>
+        <a href="#estimator" data-i18n="navEstimator">Price Estimator</a>
+        <a href="#gallery" data-i18n="navGallery">Gallery</a>
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+        <a href="#tracker" class="nav-tracker-link" data-i18n="navTracker">Shop Tracker</a>
+      </nav>
+
+      <div class="nav-controls">
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <label class="sr-only" for="ui-language">Language</label>
+          <select id="ui-language" class="ui-language" aria-label="Interface language">
+            <option value="en">EN · English</option>
+            <option value="te">TE · తెలుగు</option>
+            <option value="hi">HI · हिन्दी</option>
+          </select>
+        </div>
+        <a href="tel:+910000000000" class="btn btn-primary btn-sm js-call-basha" data-i18n="callBasha">Call Basha</a>
+        <button type="button" class="hamburger" id="btn-hamburger" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== 1. CINEMATIC HERO SECTION ===== -->
+    <section id="home" class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img id="hero-bg-img" src="images/hero-borewell-motor.svg" alt="Borewell submersible motor and pump assembly" onerror="this.src='images/fallback-motor.svg'">
+        <div class="hero-gradient"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow-pill" data-i18n="heroEyebrow">BOREWELL SUBMERSIBLE MOTOR &amp; WATER PUMP SPECIALISTS</span>
+          <h1 class="hero-title" data-i18n="heroHeadline">Reliable Borewell Motor Repair &amp; Water Pump Services</h1>
+          <p class="hero-sub" data-i18n="heroSupport">Your trusted partner for borewell motor repairs, pump servicing, winding, installation, and maintenance.</p>
+
+          <div class="hero-ctas">
+            <button type="button" class="btn btn-primary btn-lg" id="btn-hero-request" data-i18n="heroCtaPrimary">Request a Repair</button>
+            <a href="tel:+910000000000" class="btn btn-glass btn-lg js-call-basha" data-i18n="heroCtaSecondary">Call Basha</a>
+          </div>
+
+          <div class="floating-badges" aria-label="Key specialties">
+            <span class="glass-badge">⚡ <span data-i18n="floatLabel1">Submersible Winding</span></span>
+            <span class="glass-badge">🛠️ <span data-i18n="floatLabel2">Borewell Lifting &amp; Lowering</span></span>
+            <span class="glass-badge">🎙️ <span data-i18n="floatLabel3">Telugu · Hindi · English Voice</span></span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="motor-showcase-card glass-panel">
+            <div class="rotor-ring">
+              <svg viewBox="0 0 120 120" width="96" height="96" class="spin-slow">
+                <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(229,9,20,0.35)" stroke-width="4" stroke-dasharray="12 8"/>
+                <circle cx="60" cy="60" r="34" fill="none" stroke="#38bdf8" stroke-width="3" stroke-dasharray="18 10"/>
+                <path d="M60 32 C72 48 79 56 79 66 A19 19 0 1 1 41 66 C41 56 48 48 60 32 Z" fill="rgba(56,189,248,0.22)" stroke="#38bdf8" stroke-width="2"/>
+              </svg>
+            </div>
+            <div class="showcase-info">
+              <span class="showcase-tag">AQUA PULSE WORKSHOP</span>
+              <strong>0.5 HP – 10 HP Submersible &amp; Agri Pumps</strong>
+              <p>V4 · V6 · Open-Well · 1-Phase &amp; 3-Phase Control Panels</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#services" class="scroll-indicator">
+        <span data-i18n="heroScroll">Scroll to explore services &amp; indicative rates</span>
+        <span class="scroll-arrow" aria-hidden="true">↓</span>
+      </a>
+    </section>
+
+    <!-- ===== 2. NETFLIX-STYLE ANIMATED SERVICE CATEGORIES ===== -->
+    <section id="services" class="section reveal">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-eyebrow" data-i18n="servicesEyebrow">WHAT WE DO</span>
+            <h2 class="section-title" data-i18n="servicesTitle">Borewell &amp; Water Pump Services</h2>
+            <p class="section-desc" data-i18n="servicesSub">Browse our specialized submersible motor and pump repair services. Tap any card to view details or request service.</p>
+          </div>
+          <div class="carousel-controls">
+            <button type="button" class="icon-circle-btn" id="srv-prev" aria-label="Scroll services left">‹</button>
+            <button type="button" class="icon-circle-btn" id="srv-next" aria-label="Scroll services right">›</button>
+          </div>
+        </div>
+
+        <div class="filter-pills" id="service-filters" role="tablist" aria-label="Service categories">
+          <button type="button" class="chip is-active" data-cat="all" data-i18n="filterAll">All Services</button>
+          <button type="button" class="chip" data-cat="repair" data-i18n="filterRepair">Repair &amp; Flow</button>
+          <button type="button" class="chip" data-cat="winding" data-i18n="filterWinding">Winding</button>
+          <button type="button" class="chip" data-cat="field" data-i18n="filterField">Installation &amp; Removal</button>
+          <button type="button" class="chip" data-cat="agri" data-i18n="filterAgri">Agricultural</button>
+          <button type="button" class="chip" data-cat="parts" data-i18n="filterParts">Spare Parts</button>
+        </div>
+
+        <div class="netflix-row" id="services-row" tabindex="0" aria-label="Services list"></div>
+      </div>
+    </section>
+
+    <!-- ===== 3. MOTOR CATALOG AND INDICATIVE PRICE LIST ===== -->
+    <section id="motors" class="section section-alt reveal">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-eyebrow" data-i18n="motorsEyebrow">INDICATIVE CATALOG</span>
+            <h2 class="section-title" data-i18n="motorsTitle">Explore Motors &amp; Pump Types</h2>
+            <p class="section-desc" data-i18n="motorsSub">Sample market price ranges for reference. Contact Basha for current availability and quotation.</p>
+          </div>
+          <div class="carousel-controls">
+            <button type="button" class="icon-circle-btn" id="mot-prev" aria-label="Scroll motors left">‹</button>
+            <button type="button" class="icon-circle-btn" id="mot-next" aria-label="Scroll motors right">›</button>
+          </div>
+        </div>
+
+        <div class="netflix-row motor-row" id="motors-row" tabindex="0" aria-label="Motor catalog"></div>
+
+        <div class="disclaimer-box" role="note">
+          <span class="disclaimer-icon" aria-hidden="true">ℹ️</span>
+          <p id="catalog-disclaimer">Prices are indicative. Final price depends on motor brand, HP, condition, parts, and availability. Contact Basha for the latest quotation.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4. INTERACTIVE BASIC SERVICE COST ESTIMATOR ===== -->
+    <section id="estimator" class="section reveal">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-eyebrow" data-i18n="estimatorEyebrow">INSTANT SAMPLE CALCULATOR</span>
+            <h2 class="section-title" data-i18n="estimatorTitle">Estimate Your Motor Repair Cost</h2>
+            <p class="section-desc" data-i18n="estimatorSub">Select your motor type, HP, service needed, and condition to see an approximate sample cost range.</p>
+          </div>
+        </div>
+
+        <div class="estimator-card glass-panel">
+          <div class="estimator-grid">
+            <div class="est-controls">
+              <div class="field-group">
+                <label class="field-label" for="est-motor-type" data-i18n="estMotorType">Motor Type</label>
+                <select id="est-motor-type"></select>
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="est-hp" data-i18n="estMotorHp">Motor HP</label>
+                <select id="est-hp"></select>
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="est-service-type" data-i18n="estServiceType">Service Type</label>
+                <select id="est-service-type"></select>
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="est-condition" data-i18n="estCondition">Repair Condition</label>
+                <select id="est-condition"></select>
+              </div>
+            </div>
+
+            <div class="est-output">
+              <span class="est-badge" data-i18n="estResultLabel">Estimated Sample Range</span>
+              <div class="est-price" id="est-price-range">₹1,550 – ₹2,500</div>
+              <p class="est-summary" id="est-summary-text"></p>
+              <p class="est-note" id="estimator-disclaimer">Final charges will be confirmed after inspection by the mechanic.</p>
+
+              <div class="est-actions">
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg" id="btn-est-whatsapp" data-i18n="estGetFinal">Get Final Estimate from Basha</a>
+                <button type="button" class="btn btn-ghost btn-lg" id="btn-est-prefill" data-i18n="estUseInForm">Prefill Repair Request Form</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. VOICE-FIRST REPAIR REQUEST ASSISTANT ===== -->
+    <section id="voice-assistant" class="section section-alt reveal">
+      <div class="container">
+        <div class="voice-card glass-panel">
+          <div class="voice-header">
+            <span class="section-eyebrow" data-i18n="voiceSectionEyebrow">VOICE-FIRST ASSISTANT</span>
+            <h2 class="section-title" data-i18n="voiceSectionTitle">Speak or Type Your Repair Request</h2>
+            <p class="section-desc" data-i18n="voiceSectionSub">Speak in Telugu, Hindi, or English—or type below. Review and confirm extracted details before submitting.</p>
+          </div>
+
+          <div class="lang-row" role="radiogroup" aria-label="Speech recognition language">
+            <button type="button" class="lang-chip" role="radio" data-lang="te-IN">తెలుగు <small>Telugu</small></button>
+            <button type="button" class="lang-chip" role="radio" data-lang="hi-IN">हिन्दी <small>Hindi</small></button>
+            <button type="button" class="lang-chip" role="radio" data-lang="en-IN">English <small>Indian English</small></button>
+          </div>
+
+          <div class="sample-prompts" aria-label="Sample voice complaints">
+            <button type="button" class="sample-pill" data-sample="My borewell motor is not starting, 5 HP, Ravi from Chevella, phone 9876543210">“My borewell motor is not starting.”</button>
+            <button type="button" class="sample-pill" data-sample="మా బోర్ మోటార్ స్టార్ట్ అవ్వడం లేదు, 3 HP, వెంకట్, శంషాబాద్, ఫోన్ 9876543211">“మా బోర్ మోటార్ స్టార్ట్ అవ్వడం లేదు.”</button>
+            <button type="button" class="sample-pill" data-sample="हमारा बोरवेल मोटर चालू नहीं हो रहा है, 5 HP, रमेश, मेडचल, फोन 9876543212">“हमारा बोरवेल मोटर चालू नहीं हो रहा है।”</button>
+          </div>
+
+          <div class="mic-stage">
+            <button type="button" id="btn-mic" class="mic-big" aria-pressed="false">
+              <span class="mic-pulse" aria-hidden="true"></span>
+              <span class="mic-icon-lg" aria-hidden="true">🎤</span>
+              <span id="mic-label" data-i18n="startSpeaking">Start Speaking</span>
+            </button>
+            <div class="waveform" id="voice-waveform" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <p id="voice-status" class="status-line" role="status">Ready. Tap the microphone and speak clearly.</p>
+          </div>
+
+          <label class="field-label" for="transcript" data-i18n="transcriptLabel">Recognized / Typed Complaint (Editable before saving)</label>
+          <textarea id="transcript" rows="4" placeholder="Example: My borewell motor is not starting, 5 HP, Ravi from Chevella, phone 9876543210"></textarea>
+
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary btn-lg" id="btn-review" data-i18n="reviewDetails">Review Details</button>
+            <button type="button" class="btn btn-ghost btn-lg" id="btn-clear-transcript" data-i18n="clear">Clear</button>
+          </div>
+          <p class="hint small" id="voice-support-note"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6. REAL MOTOR WORK GALLERY ===== -->
+    <section id="gallery" class="section reveal">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-eyebrow" data-i18n="galleryEyebrow">WORKSHOP &amp; FIELD</span>
+            <h2 class="section-title" data-i18n="galleryTitle">Real Motor Work</h2>
+            <p class="section-desc" data-i18n="gallerySub">Tap any photo to inspect submersible motors, copper rewinding, disassembly, and field operations.</p>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===== 7. ABOUT BASHA & CUSTOMER TRUST ===== -->
+    <section id="about" class="section section-alt reveal">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-card glass-panel">
+            <div class="mechanic-avatar" aria-hidden="true">
+              <svg viewBox="0 0 120 120" width="96" height="96">
+                <rect width="120" height="120" rx="24" fill="#181b24"/>
+                <circle cx="60" cy="44" r="20" fill="#e50914" fill-opacity="0.85"/>
+                <path d="M26 102 C26 78 94 78 94 102" fill="#334155"/>
+                <rect x="42" y="20" width="36" height="10" rx="5" fill="#38bdf8"/>
+              </svg>
+            </div>
+            <span class="section-eyebrow" data-i18n="aboutEyebrow">LOCAL EXPERTISE</span>
+            <h2 class="section-title" data-i18n="aboutTitle">Meet Your Mechanic — Basha</h2>
+            <p class="about-lead" id="about-basha-text">Aqua Pulse is built around the experience of a local borewell motor mechanic. Our goal is to make motor repair enquiries, service information, and customer follow-ups easier for people who depend on borewell water.</p>
+            <ul class="trust-bullets">
+              <li>🔧 <span data-i18n="aboutContactPerson">Lead Borewell Mechanic: Basha</span></li>
+              <li>💧 <span data-i18n="aboutFocus1">Submersible &amp; Agricultural Pump Repairs</span></li>
+              <li>📋 <span data-i18n="aboutFocus2">Honest Inspection Before Final Quotation</span></li>
+              <li>🗣️ <span data-i18n="aboutFocus3">Telugu, Hindi &amp; English Support</span></li>
+            </ul>
+          </div>
+
+          <div class="trust-card glass-panel">
+            <span class="section-eyebrow" data-i18n="trustEyebrow">TRANSPARENCY &amp; PROCESS</span>
+            <h2 class="section-title" data-i18n="trustTitle">How Your Repair Request Works</h2>
+
+            <div class="process-steps">
+              <div class="step-item">
+                <strong data-i18n="step1Title">1. Speak or Submit Enquiry</strong>
+                <p data-i18n="step1Desc">Send your motor details by voice, form, WhatsApp, or direct phone call.</p>
+              </div>
+              <div class="step-item">
+                <strong data-i18n="step2Title">2. Honest Mechanic Inspection</strong>
+                <p data-i18n="step2Desc">Basha inspects the motor, cable, starter, or borewell setup before confirming final charges.</p>
+              </div>
+              <div class="step-item">
+                <strong data-i18n="step3Title">3. Live Workshop Tracking</strong>
+                <p data-i18n="step3Desc">Track progress from Received → Under Repair → Waiting for Parts → Ready → Delivered.</p>
+              </div>
+            </div>
+
+            <div class="faq-block">
+              <h3 data-i18n="faqTitle">Frequently Asked Questions</h3>
+              <details class="faq-item" open>
+                <summary data-i18n="faq1Q">Are the prices shown on the website final?</summary>
+                <p data-i18n="faq1A">No. All prices shown are sample indicative ranges. Final charges depend on motor brand, HP, actual fault condition, and spare parts required, and are confirmed by Basha after inspection.</p>
+              </details>
+              <details class="faq-item">
+                <summary data-i18n="faq2Q">Do you handle both domestic and agricultural borewell motors?</summary>
+                <p data-i18n="faq2A">Yes. We service 0.5 HP to 3 HP domestic submersible motors as well as 3 HP to 10 HP agricultural borewell and open-well pumps.</p>
+              </details>
+              <details class="faq-item">
+                <summary data-i18n="faq3Q">Can I submit a repair request in Telugu or Hindi?</summary>
+                <p data-i18n="faq3A">Yes. Use the language switcher at the top or speak directly in Telugu, Hindi, or English in the Voice Assistant.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 8. CALL BASHA — DIRECT CONTACT SECTION ===== -->
+    <section id="contact" class="section reveal">
+      <div class="container">
+        <div class="contact-banner glass-panel">
+          <div class="contact-main">
+            <span class="section-eyebrow" data-i18n="contactEyebrow">DIRECT CONTACT</span>
+            <h2 class="section-title" data-i18n="contactTitle">Need Help With Your Borewell Motor?</h2>
+            <p class="section-desc" data-i18n="contactSub">Talk directly to Basha for repair enquiries, service requests, and price details.</p>
+
+            <div class="contact-ctas">
+              <a href="tel:+910000000000" class="btn btn-primary btn-lg js-call-basha">📞 <span data-i18n="callBasha">Call Basha</span></a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg js-whatsapp-basha">💬 <span data-i18n="whatsappBasha">WhatsApp Basha</span></a>
+              <button type="button" class="btn btn-ghost btn-lg" id="btn-request-callback" data-i18n="requestCallback">Request a Callback</button>
+            </div>
+          </div>
+
+          <dl class="contact-details">
+            <div><dt data-i18n="contactPersonLabel">Contact Person</dt><dd id="biz-contact-person">Basha</dd></div>
+            <div><dt data-i18n="contactPhoneLabel">Phone Number</dt><dd id="biz-phone-display">+91-XXXXX-XXXXX (Set in public/data/business.js)</dd></div>
+            <div><dt data-i18n="contactAreaLabel">Service Area</dt><dd id="biz-service-area">Local Villages &amp; Nearby Mandals</dd></div>
+            <div><dt data-i18n="contactHoursLabel">Working Hours</dt><dd id="biz-hours">Mon – Sun: 7:00 AM – 8:00 PM</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 9. LIVE WORKSHOP REPAIR JOB TRACKER (PRESERVED BACKEND) ===== -->
+    <section id="tracker" class="section section-alt reveal">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-eyebrow" data-i18n="trackerEyebrow">WORKSHOP JOB BOARD</span>
+            <h2 class="section-title" data-i18n="trackerTitle">Live Repair Job Tracker</h2>
+            <p class="section-desc" data-i18n="trackerSub">Track active repairs, search customer records, and update repair workflow stages.</p>
+          </div>
+          <button class="btn btn-primary btn-lg" id="btn-new-job" type="button" data-i18n="newJob">+ New Repair Job</button>
+        </div>
+
+        <div class="stats" id="stats"></div>
+
+        <div class="tracker-toolbar">
+          <div class="search-box">
+            <label class="field-label" for="home-search" data-i18n="findCustomer">Find a customer (name, phone, village)</label>
+            <input type="search" id="home-search" placeholder="Type name, phone or village" autocomplete="off">
+          </div>
+          <div class="filter-box">
+            <label class="field-label" for="filter-status" data-i18n="status">Repair Status</label>
+            <select id="filter-status" aria-label="Filter by status">
+              <option value="">All statuses</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="section-head">
+          <h3 id="home-list-title" data-i18n="activeRepairs">Active Repairs</h3>
+          <span id="jobs-count" class="hint small"></span>
+        </div>
+
+        <div id="load-error" class="banner banner-error" hidden>
+          <span id="load-error-text"></span>
+          <button type="button" class="btn btn-ghost" id="btn-retry">Try again</button>
+        </div>
+
+        <div id="home-list" class="job-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Mobile Bottom Call Action -->
+  <div class="mobile-sticky-bar">
+    <a href="tel:+910000000000" class="btn btn-primary js-call-basha">📞 <span data-i18n="callBasha">Call Basha</span></a>
+    <button type="button" class="btn btn-glass" id="btn-mobile-request" data-i18n="heroCtaPrimary">Request a Repair</button>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <strong class="footer-brand">AQUA <span class="accent-text">PULSE</span></strong>
+        <p class="footer-sub">Contact Person: <strong id="footer-contact-person">Basha</strong></p>
+        <p class="footer-sub">Phone: <a href="tel:+910000000000" class="js-call-basha" id="footer-phone">+91-XXXXX-XXXXX</a></p>
+        <p class="footer-sub">WhatsApp: <a href="#" target="_blank" rel="noopener noreferrer" class="js-whatsapp-basha" data-i18n="whatsappBasha">WhatsApp Basha</a></p>
+      </div>
+      <div>
+        <strong class="footer-heading" data-i18n="navServices">Services</strong>
+        <ul class="footer-links">
+          <li><a href="#services">Submersible Motor Repair</a></li>
+          <li><a href="#services">Motor Rewinding</a></li>
+          <li><a href="#services">Borewell Pump Installation</a></li>
+          <li><a href="#services">Agricultural Water Pump Service</a></li>
+        </ul>
+      </div>
+      <div>
+        <strong class="footer-heading">Languages</strong>
+        <div class="footer-langs">
+          <button type="button" class="chip js-set-lang" data-set-lang="en">English</button>
+          <button type="button" class="chip js-set-lang" data-set-lang="te">తెలుగు</button>
+          <button type="button" class="chip js-set-lang" data-set-lang="hi">हिन्दी</button>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p id="footer-disclaimer">Prices are indicative. Final price depends on motor brand, HP, condition, parts, and availability. Contact Basha for the latest quotation.</p>
+      <p data-i18n="footerCopy">© 2026 Aqua Pulse. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Service Detail Modal -->
+  <dialog id="dlg-service">
+    <div id="service-detail-body"></div>
+    <div class="btn-row">
+      <button type="button" class="btn btn-primary btn-lg" id="btn-book-service" data-i18n="bookThisService">Request This Service</button>
+      <a href="tel:+910000000000" class="btn btn-ghost btn-lg js-call-basha" data-i18n="callBasha">Call Basha</a>
+      <button type="button" class="btn btn-ghost" id="btn-close-service" data-i18n="close">Close</button>
+    </div>
+  </dialog>
+
+  <!-- Gallery Lightbox Modal -->
+  <dialog id="dlg-lightbox">
+    <div id="lightbox-body"></div>
+    <div class="btn-row">
+      <button type="button" class="btn btn-ghost" id="btn-close-lightbox" data-i18n="close">Close</button>
+    </div>
+  </dialog>
+
+  <!-- Create / Edit / Confirm-from-Voice Repair Request Form -->
+  <dialog id="dlg-form">
+    <form id="job-form" novalidate>
+      <h2 id="form-title" data-i18n="formNewTitle">Request a Motor Repair</h2>
+      <div id="form-banner" class="banner" hidden></div>
+
+      <label class="field-label" for="f-customerName" data-i18n="customerName">Customer Name</label>
+      <input id="f-customerName" name="customerName" type="text" maxlength="80" autocomplete="off">
+      <p class="err" data-err="customerName"></p>
+
+      <div class="two-col">
+        <div>
+          <label class="field-label" for="f-phone" data-i18n="phone">Phone Number (10-digit mobile)</label>
+          <input id="f-phone" name="phone" type="tel" inputmode="numeric" placeholder="10-digit mobile" autocomplete="off">
+          <p class="err" data-err="phone"></p>
+        </div>
+        <div>
+          <label class="field-label" for="f-village" data-i18n="village">Village / Location</label>
+          <input id="f-village" name="village" type="text" maxlength="80" autocomplete="off">
+          <p class="err" data-err="village"></p>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <label class="field-label" for="f-horsepower" data-i18n="motorHP">Motor HP</label>
+          <input id="f-horsepower" name="horsepower" type="number" step="0.25" min="0.25" max="100" inputmode="decimal" placeholder="e.g. 5">
+          <p class="err" data-err="horsepower"></p>
+        </div>
+        <div>
+          <label class="field-label" for="f-motorType" data-i18n="motorType">Motor Type</label>
+          <input id="f-motorType" name="motorType" type="text" maxlength="80" placeholder="V4 / V6 Submersible">
+          <p class="err" data-err="motorType"></p>
+        </div>
+      </div>
+
+      <label class="field-label" for="f-complaint" data-i18n="complaint">Complaint Description</label>
+      <textarea id="f-complaint" name="complaint" rows="3" maxlength="1000"></textarea>
+      <p class="err" data-err="complaint"></p>
+
+      <div class="two-col">
+        <div>
+          <label class="field-label" for="f-expectedDelivery" data-i18n="expectedDelivery">Preferred / Expected Service Date (optional)</label>
+          <input id="f-expectedDelivery" name="expectedDelivery" type="date">
+          <p class="err" data-err="expectedDelivery"></p>
+        </div>
+        <div>
+          <label class="field-label" for="f-estimatedCost" data-i18n="estimatedCost">Indicative Estimate (₹)</label>
+          <input id="f-estimatedCost" name="estimatedCost" type="number" min="0" step="50" inputmode="numeric">
+          <p class="err" data-err="estimatedCost"></p>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <label class="field-label" for="f-dateReceived" data-i18n="dateReceived">Date Received</label>
+          <input id="f-dateReceived" name="dateReceived" type="date">
+          <p class="err" data-err="dateReceived"></p>
+        </div>
+        <div>
+          <label class="field-label" for="f-status" data-i18n="status">Repair Status</label>
+          <select id="f-status" name="status"></select>
+          <p class="err" data-err="status"></p>
+        </div>
+      </div>
+
+      <p class="err" id="form-error" role="alert"></p>
+      <div class="btn-row">
+        <button type="submit" class="btn btn-primary btn-lg" id="btn-save" data-i18n="saveJob">Submit Repair Request</button>
+        <button type="button" class="btn btn-ghost btn-lg" id="btn-cancel-form" data-i18n="cancel">Cancel</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Repair Request Success Confirmation Modal -->
+  <dialog id="dlg-submitted">
+    <div class="success-modal-body">
+      <div class="success-check" aria-hidden="true">✓</div>
+      <h2 data-i18n="confirmSuccessTitle">Repair Request Submitted!</h2>
+      <p data-i18n="confirmSuccessMsg">Your motor repair enquiry has been logged in Aqua Pulse. You can also call or WhatsApp Basha directly for faster coordination.</p>
+      <div id="submitted-summary" class="submitted-card"></div>
+      <div class="btn-row">
+        <a href="tel:+910000000000" class="btn btn-primary btn-lg js-call-basha">📞 <span data-i18n="callBasha">Call Basha</span></a>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg" id="btn-submitted-whatsapp">💬 <span data-i18n="whatsappBasha">WhatsApp Basha</span></a>
+        <button type="button" class="btn btn-ghost" id="btn-close-submitted" data-i18n="close">Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Job Details Modal -->
+  <dialog id="dlg-detail">
+    <div id="detail-body"></div>
+    <div class="btn-row">
+      <button type="button" class="btn btn-primary" id="btn-edit">Edit</button>
+      <button type="button" class="btn btn-danger" id="btn-delete">Delete</button>
+      <button type="button" class="btn btn-ghost" id="btn-close-detail" data-i18n="close">Close</button>
+    </div>
+  </dialog>
+
+  <!-- Delete Confirmation Modal -->
+  <dialog id="dlg-confirm">
+    <h2>Delete this job?</h2>
+    <p id="confirm-text"></p>
+    <div class="btn-row">
+      <button type="button" class="btn btn-danger btn-lg" id="btn-confirm-delete">Yes, delete</button>
+      <button type="button" class="btn btn-ghost btn-lg" id="btn-cancel-delete">Keep it</button>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data/business.js"></script>
+  <script src="data/catalog.js"></script>
+  <script src="parser.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

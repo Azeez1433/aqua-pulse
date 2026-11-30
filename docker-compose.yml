@@ -1,0 +1,16 @@
+services:
+  aqua-pulse:
+    build: .
+    container_name: aqua-pulse
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - DATA_DIR=/app/data
+    volumes:
+      # Named volume keeps jobs.json safe across restarts and rebuilds
+      - borewell_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  borewell_data:

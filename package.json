@@ -1,0 +1,20 @@
+{
+  "name": "aqua-pulse",
+  "version": "1.0.0",
+  "description": "Voice-first repair management assistant for borewell and submersible pump motor mechanics",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/parser.test.js && node --test test/api.test.js test/ui.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1"
+  }
+}
